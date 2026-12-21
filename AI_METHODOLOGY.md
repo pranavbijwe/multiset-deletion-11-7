@@ -5,13 +5,16 @@ workflow and assumes full scholarly responsibility for this package. AI
 systems are credited below and are not co-authors.
 
 **AI contributions.**
-- DeepSeek v4.1 Flash via OpenCode explored the constraints and assisted with exact verification scripting,
-  Lean 4.37.0 replay, provenance and license auditing, and preparation of this
-  release.
-- Google Antigravity (Gemini / Neon) supplied foundational architecture and
-  groundwork for the broader research workflow.
-- Astra provided orchestration, auditing, and formalization during its
-  session.
+- DeepSeek v4.1 Flash via OpenCode explored the constraints, generated the
+  $C_3(3^3,1^2)$ SAT/DRAT certificates, and assisted with exact verification
+  scripting, Lean 4.37.0 replay, provenance and license auditing, and
+  preparation of this release.
+- Google Antigravity (Gemini / Neon) supplied the research swarm architecture,
+  directed the $C_3(3^3,1^2)$ elimination and packaging workflow, and conducted
+  an independent blind referee audit (rebuilding all reductions, CNFs, planted
+  controls, and 1,072 DRAT verifications from raw multisets).
+- Astra provided orchestration, auditing, and formalization for the general
+  $M(11,7) \le 1769$ and $M(10,7) \le 1161$ bounds during its session.
 
 **Verification standard.** The Python scripts check the certificate and regenerate the lower-bound construction. The Lean file uses no `sorry`, no `native_decide`, and no custom axioms; its axiom
 report is limited to Lean's standard `propext`, `Classical.choice`, and
