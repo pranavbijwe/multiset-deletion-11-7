@@ -1,0 +1,12 @@
+{"claim":"theorem","statement":"No sigma-invariant single-deletion multiset code of size 1769 on 11 symbols of degree 7 exists for sigma of cycle type 2^4 1^3; holds for every conjugate in S_11","status":"verified"}
+{"claim":"combined_scope","statement":"Together with sibling releases, eliminates 11/12 prime-order cycle types in S_11 at size 1769; only 2^5 1 remains open among prime-order types; no priority claim","status":"verified"}
+{"claim":"profile_partition","statement":"4398 size-1769 profiles partition exactly into 2392 fixed-infeasible + 2006 fixed-feasible with zero gaps","status":"verified"}
+{"artifact":"certs/fixed_infeas_2392_kis.core.drat.xz","bytes":134280,"sha256":"c8f2629c7a2eac094256a2904b37b1399ddd8aaf099da40cab435b5b331c5452"}
+{"artifact":"certs/fixed_infeas_2392_kis.core.drat","bytes":1566385,"sha256":"acbeb8a8502a15cbdd41f69b43dc07d539f3b07e42b2baa7b9567d69a814b655","mini_drat":"steps=37619 rup=4474 rat=0 del=33145"}
+{"artifact":"certs/grouped_all2006.trim.drat.xz","bytes":2376564,"sha256":"54266577ff371bdba587b2f09752c38b74f07c4df98eb77acdd3a13a124626e6"}
+{"artifact":"certs/grouped_all2006.trim.drat","bytes":33777080,"sha256":"91c9eefdbf36f90eaf416306af9e593db0f8ab456eef3f4cb6af85ebaa6daf48","mini_drat":"steps=245412 rup=85376 rat=0 del=160036"}
+{"artifact":"fixed_infeas_2392.cnf (rebuilt in replay)","bytes":2284415,"vars":16998,"clauses":148927,"sha256":"724353b386f3d0e7989a6f9d017fee5d3d27bd973ce778223809e1c1ab568d38"}
+{"artifact":"grouped_all2006.cnf (rebuilt in replay)","bytes":4005623,"vars":24670,"clauses":254542,"sha256":"d6c1a51bf50eeb3740524dda9dcea4c924ec94c8a497a48f12caef006cf3128e"}
+{"artifact":"VerifyIneqs.lean","theorems":5,"sorry":0,"native_decide":0,"lean_version":"4.37.0","axioms":["propext","Classical.choice","Quot.sound"]}
+{"claim":"replay","command":"bash replay.sh","expected_final_line":"REPLAY PASS"}
+{"authorship":"Sole human author: Pranav Bijwe (MIT). AI disclosure: Gemini 4 Neon (blind referee audit + VerifyIneqs.lean), DeepSeek (packaging and stdlib-only verifier)."}
