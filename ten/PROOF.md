@@ -194,7 +194,7 @@ P & \text{distinct deletion shadow patterns (with multiplicity)}
 
 Thus for every word \(w\) of pattern \(P\),
 \[
-\sum_{\substack{y\text{ a distinct}\\\text{deletion shadow of }w}}W(\operatorname{pat}(y))
+\sum_{\substack{y\text{ a distinct}\\\text{deletion shadow of }w}}W(\mathrm{pat}(y))
 +30\cdot[P=1111111]
 =30+e(P),
 \tag{5}
